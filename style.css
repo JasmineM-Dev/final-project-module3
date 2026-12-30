@@ -492,6 +492,7 @@ STEPS ↓
     font-size: 36px;
     font-weight: 600;
     line-height: 1;
+    flex-shrink: 0;
 }
 
 .step__title {
@@ -505,6 +506,7 @@ STEPS ↓
     display: flex;
     flex-direction: column;
     margin-left: 24px;
+    max-width: 320px;
 }
 
 .step__para {
